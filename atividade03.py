@@ -13,7 +13,7 @@ numero_dec = 10.5
 texto = "Dez"
 valor_log = True
 
-print(numero_int, numero_dec, texto, valor_log)
+print(numero_int)
 print(numero_dec)
 print(texto)
 print(valor_log)
